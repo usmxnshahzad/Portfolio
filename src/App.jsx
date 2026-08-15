@@ -458,7 +458,7 @@ function App() {
 
         <section className="section" id="about">
           <div className="shell">
-            <SectionHeading index="01 — About me" title="Curious by nature, practical by choice." />
+            <SectionHeading index="01 — About me" title="Always curious, always figuring things out" />
             <div className="about-grid">
               <aside className="about-card reveal">
                 <div className="about-portrait">
