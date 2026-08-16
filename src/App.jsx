@@ -180,6 +180,14 @@ const certificates = [
     date: 'Aug 2026',
     image: '/credentials/claude-code-101.png',
   },
+  {
+    title: 'AI Fluency: Framework & Foundations',
+    issuer: 'Anthropic Education',
+    detail: 'Framework for working fluently with AI systems and foundations',
+    date: 'Aug 2026',
+    image: '/credentials/ai-fluency.png',
+    href: 'https://verify.skilljar.com/c/84oxvme62e9i',
+  },
 ]
 
 const recommendations = [
@@ -240,10 +248,16 @@ const courses = [
     meta: 'Completed 2026',
     focus: 'Agentic coding workflows, prompting patterns, working effectively with AI tooling',
   },
+  {
+    title: 'AI Fluency: Framework & Foundations',
+    provider: 'Anthropic Education',
+    meta: 'Completed Aug 2026',
+    focus: 'AI fluency framework, foundations for effective human–AI collaboration',
+  },
 ]
 
 const facts = [
-  { label: 'Studying', value: 'BS CIS · NED University' },
+  { label: 'Studying', value: 'B.E. CIS · NED University' },
   { label: 'Semester', value: '5th · Class of 2028' },
   { label: 'Working at', value: 'Virtusoft · Frontend' },
   { label: 'Based in', value: 'Karachi, Pakistan' },
@@ -412,9 +426,9 @@ function App() {
               </p>
               <h1 className="hero-enter">I build things that actually work.</h1>
               <p className="hero-summary hero-enter">
-                Fifth-semester Computer &amp; Information Systems student at NED University and a
-                frontend developer at Virtusoft. I like turning coursework into things that
-                actually run.
+                Fifth-semester B.E. in Computer Information/Systems Engineering (CIS) student at
+                NED University and a frontend developer at Virtusoft. I like turning coursework
+                into things that actually run.
               </p>
               <div className="hero-actions hero-enter">
                 <button className="button button-primary" onClick={() => scrollTo('projects')}>
@@ -458,7 +472,7 @@ function App() {
 
         <section className="section" id="about">
           <div className="shell">
-            <SectionHeading index="01 — About me" title="Always curious, always figuring things out" />
+            <SectionHeading index="01 — About me" title="Always curious, always figuring things out." />
             <div className="about-grid">
               <aside className="about-card reveal">
                 <div className="about-portrait">
@@ -477,8 +491,8 @@ function App() {
               </aside>
               <div className="about-copy reveal">
                 <p>
-                  I&apos;m a Computer &amp; Information Systems student at NED University, with an
-                  A-Levels pre-engineering background from{' '}
+                  I&apos;m a B.E. in Computer Information/Systems Engineering (CIS) student at NED
+                  University, with an A-Levels pre-engineering background from{' '}
                   <a href="https://ibnseenaschool.net/" target="_blank" rel="noreferrer">
                     Ibn Seena English High School
                   </a>
@@ -661,7 +675,7 @@ function App() {
                   <div>
                     <span>2024 — 2028 (expected)</span>
                     <h4>NED University of Engineering &amp; Technology</h4>
-                    <p>BS Computer &amp; Information Systems · 5th semester</p>
+                    <p>B.E. in Computer Information/Systems Engineering (CIS) · 5th semester</p>
                     <div className="tag-list">
                       <span>DBMS</span>
                       <span>OOP</span>
@@ -715,7 +729,7 @@ function App() {
               {certificates.map((credential) => (
                 <a
                   className="credential-card reveal"
-                  href={credential.image}
+                  href={credential.href || credential.image}
                   target="_blank"
                   rel="noreferrer"
                   key={credential.title}
