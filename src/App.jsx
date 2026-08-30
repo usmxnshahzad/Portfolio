@@ -742,12 +742,6 @@ function App() {
                       </a>
                     </h4>
                     <p>B.E. in Computer Information/Systems Engineering (CIS) · 5th semester</p>
-                    <div className="tag-list">
-                      <span>DBMS</span>
-                      <span>OOP</span>
-                      <span>Data Structures</span>
-                      <span>Algorithms</span>
-                    </div>
                   </div>
                 </article>
                 <article className="education-card reveal">
