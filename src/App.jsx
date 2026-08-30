@@ -47,9 +47,48 @@ const navItems = sections.filter((section) => section.id !== 'home')
 
 const projects = [
   {
+    title: 'traviN Admin Panel',
+    category: 'Frontend',
+    index: '01',
+    description:
+      'Frontend internship project at Virtusoft. Operations console for traviN covering bookings, customers, analytics, payments and support — owned end to end.',
+    outcome:
+      'As a Virtusoft intern I designed the UI, integrated production APIs and shipped a responsive admin surface with dashboards, data tables and role-aware navigation.',
+    tags: ['React', 'TypeScript', 'Zustand', 'Zod'],
+    href: 'https://github.com/usmxnshahzad/Travin-adminpanel',
+    accent: 'violet',
+  },
+  {
+    title: 'traviN',
+    category: 'Frontend',
+    index: '02',
+    description:
+      'Frontend internship project at Virtusoft. Customer-facing travel product for flights, hotels and trip planning.',
+    outcome:
+      'As a Virtusoft intern, working under the lead engineer, I contributed UI, motion and API integration, keeping layouts responsive across search, booking and trip-planning flows.',
+    tags: ['Next.js', 'React', 'Framer Motion', 'Zustand', 'REST APIs'],
+    href: 'https://github.com/usmxnshahzad/Travin-frontend',
+    accent: 'indigo',
+  },
+  {
+    title: 'n8n AI Scheduling Agent',
+    category: 'AI',
+    index: '03',
+    description:
+      'A no-code AI agent that takes a chat request and books it on Google Calendar — built during the Developer Hub for AI internship on Nextwork’s Building an AI Workflow track.',
+    outcome:
+      'Wired a chat trigger to an n8n AI agent with OpenAI and a Calendar tool, then fixed looping bookings by reading agent logs and mapping calendar start and end times from the model’s output.',
+    tags: ['n8n', 'OpenAI', 'Google Calendar', 'AI agents'],
+    accent: 'lime',
+    links: [
+      { label: 'Report', href: '/projects/n8n-report.docx' },
+      { label: 'Roadmap', href: '/projects/n8n-roadmap.docx' },
+    ],
+  },
+  {
     title: 'CinemaDB',
     category: 'Full stack',
-    index: '01',
+    index: '04',
     description:
       'An intelligent movie streaming database that turns watch history, ratings, mood and movie metadata into recommendations worth acting on.',
     outcome:
@@ -61,19 +100,19 @@ const projects = [
   {
     title: 'Role-based Auth Platform',
     category: 'Full stack',
-    index: '02',
+    index: '05',
     description:
       'A full-stack authentication flow with separate admin and user journeys, protected routes and account management.',
     outcome:
       'Wired a React client to Express and MongoDB with bcrypt hashing and JWT sessions, keeping admin and user access strictly separated.',
     tags: ['React', 'Express', 'MongoDB', 'JWT'],
     href: 'https://github.com/usmxnshahzad/fullstk-auth-admin-user',
-    accent: 'indigo',
+    accent: 'teal',
   },
   {
     title: 'Huffman Compression Suite',
     category: 'Systems',
-    index: '03',
+    index: '06',
     description:
       'A lossless file and folder compression toolkit with automatic format detection, archive support and integrity validation.',
     outcome:
@@ -84,7 +123,7 @@ const projects = [
   {
     title: 'Online Car Rental System',
     category: 'Systems',
-    index: '04',
+    index: '07',
     description:
       'A desktop rental workflow covering inventory, secure sign-in, booking periods, invoicing and payment options.',
     outcome:
@@ -96,7 +135,7 @@ const projects = [
   {
     title: 'School Management System',
     category: 'Systems',
-    index: '05',
+    index: '08',
     description:
       'A records system for Sindh school census data, keeping schools, teachers and facility details behind a single sign-in instead of scattered spreadsheets.',
     outcome:
@@ -108,7 +147,7 @@ const projects = [
   {
     title: 'Shortest Path Visualizer',
     category: 'Algorithms',
-    index: '06',
+    index: '09',
     description:
       'A terminal maze explorer that animates how breadth-first search fans out and locks onto the exit.',
     outcome:
@@ -119,7 +158,7 @@ const projects = [
   {
     title: 'Slot Machine Simulator',
     category: 'Algorithms',
-    index: '07',
+    index: '10',
     description:
       'A command-line game with deposits, configurable paylines, weighted symbols and a full balance loop.',
     outcome:
@@ -131,10 +170,10 @@ const projects = [
 
 const skills = [
   { label: 'Languages', items: ['JavaScript', 'Python', 'SQL'] },
-  { label: 'Frontend', items: ['React', 'Tailwind CSS', 'GSAP', 'Framer Motion', 'Three.js', 'Zustand', 'Zod', 'Responsive UI'] },
+  { label: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'GSAP', 'Framer Motion', 'Three.js', 'Zustand', 'Zod', 'Responsive UI'] },
   { label: 'Backend', items: ['Node.js', 'Express', 'Flask', 'REST APIs'] },
   { label: 'Data', items: ['MongoDB', 'MySQL', 'DBMS indexing', 'Pandas'] },
-  { label: 'Concepts', items: ['JWT auth', 'OOP', 'DSA', 'ML recommendations', 'Cybersecurity basics'] },
+  { label: 'Concepts', items: ['JWT auth', 'OOP', 'DSA', 'ML recommendations', 'n8n workflows', 'Cybersecurity basics'] },
 ]
 
 const certificates = [
@@ -188,6 +227,13 @@ const certificates = [
     image: '/credentials/ai-fluency.png',
     href: 'https://verify.skilljar.com/c/84oxvme62e9i',
   },
+  {
+    title: 'Solutions Architecture Job Simulation',
+    issuer: 'Forage',
+    detail: 'Client needs assessment, solution design, and presenting a recommendation',
+    date: 'Aug 2026',
+    image: '/credentials/solutions-architecture.png',
+  },
 ]
 
 const recommendations = [
@@ -231,12 +277,6 @@ const courses = [
     focus: 'Syntax, functions, data structures, browser interactivity',
   },
   {
-    title: 'No-code AI agent development',
-    provider: 'Developer Hub for AI',
-    meta: 'Internship track',
-    focus: 'Agent workflows, tooling and a staged build roadmap',
-  },
-  {
     title: 'Cybersecurity Job Simulation',
     provider: 'Mastercard · Forage',
     meta: 'Completed Jan 2026',
@@ -253,6 +293,12 @@ const courses = [
     provider: 'Anthropic Education',
     meta: 'Completed Aug 2026',
     focus: 'AI fluency framework, foundations for effective human–AI collaboration',
+  },
+  {
+    title: 'Solutions Architecture Job Simulation',
+    provider: 'Forage',
+    meta: 'Completed Aug 2026',
+    focus: 'Assessing client needs, designing a solution, evaluating and presenting a recommendation',
   },
 ]
 
@@ -365,7 +411,7 @@ function App() {
           sparkle={false}
           waveAmplitude={0}
         />
-      </div>
+        </div>
 
       <main ref={mainRef}>
         <header className="site-header">
@@ -463,12 +509,12 @@ function App() {
             <div className="hero-visual hero-enter">
               <Cubes faceColor="#150f1f" rippleColor="#a855f7" />
             </div>
-          </div>
+        </div>
           <button className="scroll-hint" onClick={() => scrollTo('about')}>
             <span>Scroll</span>
             <ArrowDown size={15} />
-          </button>
-        </section>
+        </button>
+      </section>
 
         <section className="section" id="about">
           <div className="shell">
@@ -482,8 +528,8 @@ function App() {
                   <span />
                   Open to internships &amp; collaboration
                 </p>
-                <a className="about-contact" href="tel:0328279582">
-                  <Phone size={15} /> 0328279582
+                <a className="about-contact" href="tel:03282719582">
+                  <Phone size={15} /> 03282719582
                 </a>
                 <a className="about-contact" href="mailto:usmxnshahzad@gmail.com">
                   <Mail size={15} /> usmxnshahzad@gmail.com
@@ -491,15 +537,15 @@ function App() {
               </aside>
               <div className="about-copy reveal">
                 <p>
-                  I&apos;m a B.E. in Computer Information/Systems Engineering (CIS) student at NED
+                  I&apos;m a B.E. in Computer Information Systems Engineering (CIS) student at NED
                   University, with an A-Levels pre-engineering background from{' '}
                   <a href="https://ibnseenaschool.net/" target="_blank" rel="noreferrer">
                     Ibn Seena English High School
                   </a>
                   . I currently work at
-                  Virtusoft, where I started as a Frontend Engineer Intern and moved into a
-                  Frontend Developer Trainee role, and I previously interned at Developer Hub for
-                  AI.
+                  Virtusoft on traviN, where I started as a Frontend Engineer Intern and moved
+                  into a Frontend Developer Trainee role, and I previously interned at Developer
+                  Hub for AI.
                 </p>
                 <p>
                   I like building things that go beyond tutorials — a movie recommendation engine
@@ -538,15 +584,17 @@ function App() {
                   <span>Virtusoft</span>
                   <h3>Frontend Engineer Intern → Frontend Developer Trainee</h3>
                   <p>
-                    Started as an intern and was retained as a trainee. I build responsive
-                    interfaces and admin panels, integrate APIs and contribute to
-                    production-facing frontend work.
+                    Started as an intern and was retained as a trainee on traviN. Under the lead
+                    engineer I contributed to the customer-facing product — UI, motion and API
+                    integration — and independently owned the admin panel, designing the interface,
+                    wiring production APIs and keeping it responsive.
                   </p>
                   <div className="tag-list">
                     <span>React</span>
-                    <span>Responsive UI</span>
+                    <span>Next.js</span>
                     <span>Admin panels</span>
                     <span>API integration</span>
+                    <span>Framer Motion</span>
                   </div>
                 </div>
               </article>
@@ -559,13 +607,14 @@ function App() {
                   <span>Developer Hub for AI</span>
                   <h3>AI Intern</h3>
                   <p>
-                    Worked through practical AI workflows and roadmaps, from framing an initial
-                    use case to shaping it into something implementable.
+                    Built no-code AI agent workflows in n8n — connecting chat triggers, language
+                    models and tools such as Google Calendar, then tracing agent logs and JSON
+                    expressions until the flow ran reliably.
                   </p>
                   <div className="tag-list">
-                    <span>AI workflows</span>
-                    <span>Research</span>
-                    <span>Product thinking</span>
+                    <span>n8n</span>
+                    <span>AI agents</span>
+                    <span>Workflow design</span>
                   </div>
                 </div>
               </article>
@@ -589,7 +638,7 @@ function App() {
                 </div>
               </article>
             </div>
-          </div>
+        </div>
         </section>
 
         <section className="section" id="projects">
@@ -632,17 +681,30 @@ function App() {
                         <span key={tag}>{tag}</span>
                       ))}
                     </div>
-                    {project.href && (
-                      <a
-                        href={project.href}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`Open ${project.title} on GitHub`}
-                      >
-                        <Github width={18} height={18} />
-                        <ArrowUpRight size={14} />
-                      </a>
-                    )}
+                    <div className="project-links">
+                      {project.links?.map((link) => (
+                        <a
+                          key={link.label}
+                          className="project-doc-link"
+                          href={link.href}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {link.label} <ArrowUpRight size={13} />
+                        </a>
+                      ))}
+                      {project.href && (
+                        <a
+                          href={project.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          aria-label={`Open ${project.title} on GitHub`}
+                        >
+                          <Github width={18} height={18} />
+                          <ArrowUpRight size={14} />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </article>
               ))}
@@ -674,7 +736,11 @@ function App() {
                   <GraduationCap size={22} />
                   <div>
                     <span>2024 — 2028 (expected)</span>
-                    <h4>NED University of Engineering &amp; Technology</h4>
+                    <h4>
+                      <a href="https://www.neduet.edu.pk/" target="_blank" rel="noreferrer">
+                        NED University of Engineering &amp; Technology
+                      </a>
+                    </h4>
                     <p>B.E. in Computer Information/Systems Engineering (CIS) · 5th semester</p>
                     <div className="tag-list">
                       <span>DBMS</span>
@@ -786,7 +852,7 @@ function App() {
                     </div>
                     <p className="course-meta">{course.meta}</p>
                     <p className="course-focus">{course.focus}</p>
-                  </li>
+            </li>
                 ))}
               </ul>
             </div>
@@ -811,10 +877,10 @@ function App() {
                     Email me<strong>usmxnshahzad@gmail.com</strong>
                   </span>
                 </a>
-                <a href="tel:0328279582">
+                <a href="tel:03282719582">
                   <Phone size={17} />
                   <span>
-                    Call me<strong>0328279582</strong>
+                    Call me<strong>03282719582</strong>
                   </span>
                 </a>
                 <a
@@ -835,8 +901,8 @@ function App() {
                 </a>
               </div>
             </div>
-          </div>
-        </section>
+        </div>
+      </section>
 
         <footer>
           <div className="shell footer-grid">
