@@ -47,9 +47,21 @@ const navItems = sections.filter((section) => section.id !== 'home')
 
 const projects = [
   {
+    title: 'Creative Arts Connect',
+    category: 'Full stack',
+    index: '01',
+    description:
+      'A therapist-matching platform for creative arts therapies — art, music, play, dance and drama — connecting people with vetted therapists online and in person. Built at Virtusoft.',
+    outcome:
+      'Worked across the stack: designed UI for the public site, admin panel and therapist panel; built APIs, integrated Stripe APIs, added WebSockets and database tables; then wired those APIs into the frontend.',
+    tags: ['APIs', 'Stripe', 'WebSockets', 'React', 'Admin panel'],
+    href: 'https://creativeartsconnect.com/',
+    accent: 'fuchsia',
+  },
+  {
     title: 'traviN Admin Panel',
     category: 'Frontend',
-    index: '01',
+    index: '02',
     description:
       'Frontend internship project at Virtusoft. Operations console for traviN covering bookings, customers, analytics, payments and support — owned end to end.',
     outcome:
@@ -61,7 +73,7 @@ const projects = [
   {
     title: 'traviN',
     category: 'Frontend',
-    index: '02',
+    index: '03',
     description:
       'Frontend internship project at Virtusoft. Customer-facing travel product for flights, hotels and trip planning.',
     outcome:
@@ -73,7 +85,7 @@ const projects = [
   {
     title: 'n8n AI Scheduling Agent',
     category: 'AI',
-    index: '03',
+    index: '04',
     description:
       'A no-code AI agent that takes a chat request and books it on Google Calendar — built during the Developer Hub for AI internship on Nextwork’s Building an AI Workflow track.',
     outcome:
@@ -88,7 +100,7 @@ const projects = [
   {
     title: 'CinemaDB',
     category: 'Full stack',
-    index: '04',
+    index: '05',
     description:
       'An intelligent movie streaming database that turns watch history, ratings, mood and movie metadata into recommendations worth acting on.',
     outcome:
@@ -100,7 +112,7 @@ const projects = [
   {
     title: 'Role-based Auth Platform',
     category: 'Full stack',
-    index: '05',
+    index: '06',
     description:
       'A full-stack authentication flow with separate admin and user journeys, protected routes and account management.',
     outcome:
@@ -112,7 +124,7 @@ const projects = [
   {
     title: 'Huffman Compression Suite',
     category: 'Systems',
-    index: '06',
+    index: '07',
     description:
       'A lossless file and folder compression toolkit with automatic format detection, archive support and integrity validation.',
     outcome:
@@ -123,7 +135,7 @@ const projects = [
   {
     title: 'Online Car Rental System',
     category: 'Systems',
-    index: '07',
+    index: '08',
     description:
       'A desktop rental workflow covering inventory, secure sign-in, booking periods, invoicing and payment options.',
     outcome:
@@ -135,7 +147,7 @@ const projects = [
   {
     title: 'School Management System',
     category: 'Systems',
-    index: '08',
+    index: '09',
     description:
       'A records system for Sindh school census data, keeping schools, teachers and facility details behind a single sign-in instead of scattered spreadsheets.',
     outcome:
@@ -147,7 +159,7 @@ const projects = [
   {
     title: 'Shortest Path Visualizer',
     category: 'Algorithms',
-    index: '09',
+    index: '10',
     description:
       'A terminal maze explorer that animates how breadth-first search fans out and locks onto the exit.',
     outcome:
@@ -158,7 +170,7 @@ const projects = [
   {
     title: 'Slot Machine Simulator',
     category: 'Algorithms',
-    index: '10',
+    index: '11',
     description:
       'A command-line game with deposits, configurable paylines, weighted symbols and a full balance loop.',
     outcome:
@@ -171,7 +183,7 @@ const projects = [
 const skills = [
   { label: 'Languages', items: ['JavaScript', 'Python', 'SQL'] },
   { label: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'GSAP', 'Framer Motion', 'Three.js', 'Zustand', 'Zod', 'Responsive UI'] },
-  { label: 'Backend', items: ['Node.js', 'Express', 'Flask', 'REST APIs'] },
+  { label: 'Backend', items: ['Node.js', 'Express', 'Flask', 'REST APIs', 'Camunda'] },
   { label: 'Data', items: ['MongoDB', 'MySQL', 'DBMS indexing', 'Pandas'] },
   { label: 'Concepts', items: ['JWT auth', 'OOP', 'DSA', 'ML recommendations', 'n8n workflows', 'Cybersecurity basics'] },
 ]
@@ -305,7 +317,7 @@ const courses = [
 const facts = [
   { label: 'Studying', value: 'B.E. CIS · NED University' },
   { label: 'Semester', value: '5th · Class of 2028' },
-  { label: 'Working at', value: 'Virtusoft · Frontend' },
+  { label: 'Worked at', value: 'Virtusoft · Fullstack' },
   { label: 'Based in', value: 'Karachi, Pakistan' },
 ]
 
@@ -473,7 +485,7 @@ function App() {
               <h1 className="hero-enter">I build things that actually work.</h1>
               <p className="hero-summary hero-enter">
                 Fifth-semester B.E. in Computer Information/Systems Engineering (CIS) student at
-                NED University and a frontend developer at Virtusoft. I like turning coursework
+                NED University and a fullstack trainee at Virtusoft. I like turning coursework
                 into things that actually run.
               </p>
               <div className="hero-actions hero-enter">
@@ -542,10 +554,9 @@ function App() {
                   <a href="https://ibnseenaschool.net/" target="_blank" rel="noreferrer">
                     Ibn Seena English High School
                   </a>
-                  . I currently work at
-                  Virtusoft on traviN, where I started as a Frontend Engineer Intern and moved
-                  into a Frontend Developer Trainee role, and I previously interned at Developer
-                  Hub for AI.
+                  . I worked at
+                  Virtusoft, where I started as a Frontend Engineer Intern and moved into a
+                  Fullstack Trainee role, and I previously interned at Developer Hub for AI.
                 </p>
                 <p>
                   I like building things that go beyond tutorials — a movie recommendation engine
@@ -576,25 +587,26 @@ function App() {
             />
             <div className="timeline">
               <article className="timeline-item reveal">
-                <div className="timeline-date">Feb 2026 — Present</div>
+                <div className="timeline-date">Feb 2026 — Nov 2026</div>
                 <div className="timeline-marker">
                   <BriefcaseBusiness size={17} />
                 </div>
                 <div className="timeline-content">
                   <span>Virtusoft</span>
-                  <h3>Frontend Engineer Intern → Frontend Developer Trainee</h3>
+                  <h3>Frontend Engineer Intern → Fullstack Trainee</h3>
                   <p>
-                    Started as an intern and was retained as a trainee on traviN. Under the lead
-                    engineer I contributed to the customer-facing product — UI, motion and API
-                    integration — and independently owned the admin panel, designing the interface,
-                    wiring production APIs and keeping it responsive.
+                    Started as an intern and was retained as a fullstack trainee. On traviN I
+                    contributed UI, motion and API integration under the lead engineer and owned
+                    the admin panel. On Creative Arts Connect I built APIs, integrated Stripe
+                    APIs, added WebSockets and database tables, and handled frontend integration,
+                    UI, and the admin and therapist panels.
                   </p>
                   <div className="tag-list">
                     <span>React</span>
-                    <span>Next.js</span>
+                    <span>APIs</span>
+                    <span>Stripe</span>
+                    <span>WebSockets</span>
                     <span>Admin panels</span>
-                    <span>API integration</span>
-                    <span>Framer Motion</span>
                   </div>
                 </div>
               </article>
@@ -698,9 +710,11 @@ function App() {
                           href={project.href}
                           target="_blank"
                           rel="noreferrer"
-                          aria-label={`Open ${project.title} on GitHub`}
+                          aria-label={`Open ${project.title}`}
                         >
-                          <Github width={18} height={18} />
+                          {project.href.includes('github.com') ? (
+                            <Github width={18} height={18} />
+                          ) : null}
                           <ArrowUpRight size={14} />
                         </a>
                       )}
