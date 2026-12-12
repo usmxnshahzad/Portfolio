@@ -67,7 +67,6 @@ const projects = [
     outcome:
       'As a Virtusoft intern I designed the UI, integrated production APIs and shipped a responsive admin surface with dashboards, data tables and role-aware navigation.',
     tags: ['React', 'TypeScript', 'Zustand', 'Zod'],
-    href: 'https://github.com/usmxnshahzad/Travin-adminpanel',
     accent: 'violet',
   },
   {
@@ -79,7 +78,6 @@ const projects = [
     outcome:
       'As a Virtusoft intern, working under the lead engineer, I contributed UI, motion and API integration, keeping layouts responsive across search, booking and trip-planning flows.',
     tags: ['Next.js', 'React', 'Framer Motion', 'Zustand', 'REST APIs'],
-    href: 'https://github.com/usmxnshahzad/Travin-frontend',
     accent: 'indigo',
   },
   {
@@ -106,7 +104,6 @@ const projects = [
     outcome:
       'Built a hybrid engine blending TF-IDF and cosine similarity with mood-to-genre weighting and collaborative signals, rebuilt live from MySQL.',
     tags: ['Python', 'Flask', 'MySQL', 'scikit-learn'],
-    href: 'https://github.com/usmxnshahzad/cinemadb',
     accent: 'violet',
   },
   {
@@ -118,7 +115,6 @@ const projects = [
     outcome:
       'Wired a React client to Express and MongoDB with bcrypt hashing and JWT sessions, keeping admin and user access strictly separated.',
     tags: ['React', 'Express', 'MongoDB', 'JWT'],
-    href: 'https://github.com/usmxnshahzad/fullstk-auth-admin-user',
     accent: 'teal',
   },
   {
@@ -141,7 +137,6 @@ const projects = [
     outcome:
       'Applied abstract base classes and OOP boundaries, SHA-256 credential hashing and file persistence across admin and customer panels.',
     tags: ['Python', 'Tkinter', 'OOP', 'File handling'],
-    href: 'https://github.com/usmxnshahzad/Online-Car-Rental-System',
     accent: 'amber',
   },
   {
@@ -153,7 +148,6 @@ const projects = [
     outcome:
       'Split the program into auth, school and teacher modules with full create, read, update and delete over CSV storage keyed by school code and teacher ID.',
     tags: ['Python', 'CSV', 'CRUD', 'Modular design'],
-    href: 'https://github.com/usmxnshahzad/School-management-system',
     accent: 'sky',
   },
   {
@@ -250,6 +244,18 @@ const certificates = [
 
 const recommendations = [
   {
+    title: 'Letter of Recommendation — Fullstack trainee',
+    issuer: 'Virtusoft',
+    detail: 'Trainee Fullstack Developer, May–Nov 2026, in the Software Development department',
+    image: '/credentials/virtusoft-fullstack-lor.png',
+  },
+  {
+    title: 'Letter of Recommendation — Frontend internship',
+    issuer: 'Virtusoft',
+    detail: 'Frontend Developer internship, Feb–May 2026, building with React.js alongside the development team',
+    image: '/credentials/virtusoft-internship-lor.png',
+  },
+  {
     title: 'Letter of Recommendation — Front-end',
     issuer: 'NS Training',
     detail: 'Noted for clean, well-structured code and modern web standards',
@@ -316,7 +322,7 @@ const courses = [
 
 const facts = [
   { label: 'Studying', value: 'B.E. CIS · NED University' },
-  { label: 'Semester', value: '5th · Class of 2028' },
+  { label: 'Semester', value: '6th · Class of 2028' },
   { label: 'Worked at', value: 'Virtusoft · Fullstack' },
   { label: 'Based in', value: 'Karachi, Pakistan' },
 ]
@@ -484,9 +490,9 @@ function App() {
               </p>
               <h1 className="hero-enter">I build things that actually work.</h1>
               <p className="hero-summary hero-enter">
-                Fifth-semester B.E. in Computer Information/Systems Engineering (CIS) student at
-                NED University and a fullstack trainee at Virtusoft. I like turning coursework
-                into things that actually run.
+                Sixth-semester B.E. in Computer Information/Systems Engineering (CIS) student at
+                NED University. I have finished my fullstack trainee time at Virtusoft. I like
+                turning coursework into things that actually run.
               </p>
               <div className="hero-actions hero-enter">
                 <button className="button button-primary" onClick={() => scrollTo('projects')}>
@@ -755,7 +761,7 @@ function App() {
                         NED University of Engineering &amp; Technology
                       </a>
                     </h4>
-                    <p>B.E. in Computer Information/Systems Engineering (CIS) · 5th semester</p>
+                    <p>B.E. in Computer Information/Systems Engineering (CIS) · 6th semester</p>
                   </div>
                 </article>
                 <article className="education-card reveal">
