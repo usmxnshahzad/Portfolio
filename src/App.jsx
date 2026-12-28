@@ -81,9 +81,21 @@ const projects = [
     accent: 'indigo',
   },
   {
+    title: 'CPAP',
+    category: 'Frontend',
+    index: '04',
+    description:
+      'Frontend prototype of CPAP — CP Care for Cerebral Palsy in Pakistan. An IHHN web app for families: appointments, treatment guidance, virtual consults, mobility aids, parent forum, and helpline, in English and Urdu.',
+    outcome:
+      'Built as a Virtusoft trainee for a client demonstration. The Next.js, React and TypeScript prototype uses sample data and has no backend.',
+    tags: ['Next.js', 'React', 'TypeScript', 'English/Urdu'],
+    href: 'https://github.com/usmxnshahzad/cpap-web',
+    accent: 'teal',
+  },
+  {
     title: 'n8n AI Scheduling Agent',
     category: 'AI',
-    index: '04',
+    index: '05',
     description:
       'A no-code AI agent that takes a chat request and books it on Google Calendar — built during the Developer Hub for AI internship on Nextwork’s Building an AI Workflow track.',
     outcome:
@@ -96,48 +108,40 @@ const projects = [
     ],
   },
   {
+    title: 'DawaWala',
+    category: 'Full stack',
+    index: '06',
+    description:
+      'Prescription Interaction Checker. A healthcare decision-support app that helps users spot risks in a list of prescribed medicines, with a risk score behind each warning.',
+    outcome:
+      'Team Software Engineering project. The repository documents checks for drug interactions, duplicate medicines, contraindications and prescribing cascades. The published backend uses Python, FastAPI, PostgreSQL, SQLAlchemy and JWT. My listed area is the OCR and drug-name normalization pipeline.',
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'JWT', 'OCR'],
+    href: 'https://github.com/ramen-sys/DawaWala',
+    accent: 'rose',
+  },
+  {
     title: 'CinemaDB',
     category: 'Full stack',
-    index: '05',
+    index: '07',
     description:
-      'An intelligent movie streaming database that turns watch history, ratings, mood and movie metadata into recommendations worth acting on.',
+      'IMSR-DB, an intelligent movie streaming and recommendation app. Users can search films, keep favourites and a watchlist, rate and review titles, and get suggestions from watch history.',
     outcome:
-      'Built a hybrid engine blending TF-IDF and cosine similarity with mood-to-genre weighting and collaborative signals, rebuilt live from MySQL.',
-    tags: ['Python', 'Flask', 'MySQL', 'scikit-learn'],
+      'Flask backend with a SQLite database and an HTML, CSS and JavaScript interface. Recommendations use TF-IDF and cosine similarity on genre, keywords and director, plus a four-step mood finder and a rule-based CineBot with more than 20 intents.',
+    tags: ['Python', 'Flask', 'SQLite', 'scikit-learn', 'Pandas'],
+    href: 'https://github.com/usmxnshahzad/cinemadb',
     accent: 'violet',
   },
   {
     title: 'Role-based Auth Platform',
     category: 'Full stack',
-    index: '06',
+    index: '08',
     description:
       'A full-stack authentication flow with separate admin and user journeys, protected routes and account management.',
     outcome:
       'Wired a React client to Express and MongoDB with bcrypt hashing and JWT sessions, keeping admin and user access strictly separated.',
     tags: ['React', 'Express', 'MongoDB', 'JWT'],
+    href: 'https://github.com/usmxnshahzad/fullstk-auth-admin-user',
     accent: 'teal',
-  },
-  {
-    title: 'Huffman Compression Suite',
-    category: 'Systems',
-    index: '07',
-    description:
-      'A lossless file and folder compression toolkit with automatic format detection, archive support and integrity validation.',
-    outcome:
-      'Implemented Huffman trees, bit-level readers and writers, recursive archives and a typed error hierarchy with progress reporting.',
-    tags: ['Python', 'Algorithms', 'Binary I/O', 'Tkinter'],
-    accent: 'cyan',
-  },
-  {
-    title: 'Online Car Rental System',
-    category: 'Systems',
-    index: '08',
-    description:
-      'A desktop rental workflow covering inventory, secure sign-in, booking periods, invoicing and payment options.',
-    outcome:
-      'Applied abstract base classes and OOP boundaries, SHA-256 credential hashing and file persistence across admin and customer panels.',
-    tags: ['Python', 'Tkinter', 'OOP', 'File handling'],
-    accent: 'amber',
   },
   {
     title: 'School Management System',
@@ -148,23 +152,36 @@ const projects = [
     outcome:
       'Split the program into auth, school and teacher modules with full create, read, update and delete over CSV storage keyed by school code and teacher ID.',
     tags: ['Python', 'CSV', 'CRUD', 'Modular design'],
+    href: 'https://github.com/usmxnshahzad/School-management-system',
     accent: 'sky',
   },
   {
-    title: 'Shortest Path Visualizer',
-    category: 'Algorithms',
+    title: 'Online Car Rental System',
+    category: 'Systems',
     index: '10',
     description:
-      'A terminal maze explorer that animates how breadth-first search fans out and locks onto the exit.',
+      'A desktop rental workflow covering inventory, secure sign-in, booking periods, invoicing and payment options.',
     outcome:
-      'Used queues, visited sets and path reconstruction to guarantee the shortest unweighted route, drawn frame by frame.',
-    tags: ['Python', 'BFS', 'Curses', 'Data structures'],
-    accent: 'rose',
+      'Applied abstract base classes and OOP boundaries, SHA-256 credential hashing and file persistence across admin and customer panels.',
+    tags: ['Python', 'Tkinter', 'OOP', 'File handling'],
+    href: 'https://github.com/usmxnshahzad/Online-Car-Rental-System',
+    accent: 'amber',
+  },
+  {
+    title: 'Huffman Compression Suite',
+    category: 'Systems',
+    index: '11',
+    description:
+      'A lossless file and folder compression toolkit with automatic format detection, archive support and integrity validation.',
+    outcome:
+      'Implemented Huffman trees, bit-level readers and writers, recursive archives and a typed error hierarchy with progress reporting.',
+    tags: ['Python', 'Algorithms', 'Binary I/O', 'Tkinter'],
+    accent: 'cyan',
   },
   {
     title: 'Slot Machine Simulator',
     category: 'Algorithms',
-    index: '11',
+    index: '12',
     description:
       'A command-line game with deposits, configurable paylines, weighted symbols and a full balance loop.',
     outcome:
@@ -294,81 +311,6 @@ const recommendations = [
     issuer: 'NS Training',
     detail: 'Recognised for visual problem-solving and UI/UX work',
     image: '/credentials/graphic-design-lor.png',
-  },
-]
-
-const courses = [
-  {
-    title: 'Front-end Web Development',
-    provider: 'NS Training',
-    meta: '3 months · 2025',
-    focus: 'HTML & CSS, JavaScript, Bootstrap, React, responsive layouts',
-  },
-  {
-    title: 'Full Stack Graphic Designing',
-    provider: 'NS Training',
-    meta: '3 months · 2025',
-    focus: 'Adobe Illustrator, Photoshop, UI/UX mockups, print and digital',
-  },
-  {
-    title: 'Python Essentials 2',
-    provider: 'Cisco · OpenEDG Python Institute',
-    meta: 'Certified 2025',
-    focus: 'Multi-module programs, OOP modelling, file handling, PCAP prep',
-  },
-  {
-    title: 'JavaScript Essentials 1',
-    provider: 'Cisco · JS Institute',
-    meta: 'Certified 2025',
-    focus: 'Syntax, functions, data structures, browser interactivity',
-  },
-  {
-    title: 'Python',
-    provider: 'Kaggle',
-    meta: 'Completed Dec 2026',
-    focus: 'Python fundamentals for data work',
-  },
-  {
-    title: 'Pandas',
-    provider: 'Kaggle',
-    meta: 'Completed Dec 2026',
-    focus: 'DataFrames, cleaning, and tabular analysis',
-  },
-  {
-    title: 'Intro to Machine Learning',
-    provider: 'Kaggle',
-    meta: 'Completed Dec 2026',
-    focus: 'Model building, validation, and underfitting and overfitting',
-  },
-  {
-    title: 'Intermediate Machine Learning',
-    provider: 'Kaggle',
-    meta: 'Completed Dec 2026',
-    focus: 'Missing values, categorical variables, pipelines, and model tuning',
-  },
-  {
-    title: 'Cybersecurity Job Simulation',
-    provider: 'Mastercard · Forage',
-    meta: 'Completed Jan 2026',
-    focus: 'Phishing simulation design, result interpretation, security awareness',
-  },
-  {
-    title: 'Claude Code 101',
-    provider: 'Anthropic',
-    meta: 'Completed 2026',
-    focus: 'Agentic coding workflows, prompting patterns, working effectively with AI tooling',
-  },
-  {
-    title: 'AI Fluency: Framework & Foundations',
-    provider: 'Anthropic Education',
-    meta: 'Completed Aug 2026',
-    focus: 'AI fluency framework, foundations for effective human–AI collaboration',
-  },
-  {
-    title: 'Solutions Architecture Job Simulation',
-    provider: 'Forage',
-    meta: 'Completed Aug 2026',
-    focus: 'Assessing client needs, designing a solution, evaluating and presenting a recommendation',
   },
 ]
 
@@ -905,22 +847,6 @@ function App() {
                   </a>
                 ))}
               </div>
-            </div>
-
-            <div className="credentials-block">
-              <h3 className="minor-heading reveal">Courses completed</h3>
-              <ul className="course-list">
-                {courses.map((course) => (
-                  <li className="course-row reveal" key={course.title}>
-                    <div className="course-title">
-                      <h4>{course.title}</h4>
-                      <span>{course.provider}</span>
-                    </div>
-                    <p className="course-meta">{course.meta}</p>
-                    <p className="course-focus">{course.focus}</p>
-            </li>
-                ))}
-              </ul>
             </div>
           </div>
         </section>

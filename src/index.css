@@ -620,33 +620,6 @@ main { position: relative; z-index: 1; }
 .credentials-block { margin-top: 40px; }
 .credentials-block .credentials-grid { margin-top: 0; }
 
-.course-list { display: grid; padding: 0; margin: 0; list-style: none; border-top: 1px solid var(--line); }
-.course-row {
-  display: grid;
-  grid-template-columns: 1fr .6fr 1.2fr;
-  align-items: baseline;
-  gap: 24px;
-  padding: 18px 4px;
-  border-bottom: 1px solid var(--line);
-  transition: background .25s ease;
-}
-.course-row:hover { background: rgba(255, 255, 255, .022); }
-.course-title h4 { margin: 0 0 5px; font-size: 15px; letter-spacing: -.02em; }
-.course-title span {
-  color: var(--accent-soft);
-  font-family: 'DM Mono', monospace;
-  font-size: 10px;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-.course-meta {
-  margin: 0;
-  color: var(--faint);
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-}
-.course-focus { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
-
 /* ── Contact ────────────────────────────────────────────── */
 #contact { padding-bottom: 72px; }
 .contact-copy > p {
@@ -767,7 +740,6 @@ footer nav button:hover { color: var(--accent-soft); }
   .credential-card > svg { display: none; }
   .credential-image { height: 74px; }
   .credentials-block { margin-top: 46px; }
-  .course-row { grid-template-columns: 1fr; gap: 8px; padding: 16px 0; }
   .contact-links { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; align-items: start; gap: 22px; }
   footer nav { flex-wrap: wrap; gap: 16px 22px; }
